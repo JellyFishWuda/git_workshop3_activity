@@ -2,7 +2,7 @@ module top_level (
 	/* Add your inputs here */
 	
 	// Clock
-		
+		yo instantiated the clock bro
 	// Keys
 		
 	// Leds
